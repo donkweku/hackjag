@@ -7,13 +7,14 @@
 script = ExtResource("1_0wfyh")
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1141555005]
-position = Vector2(64, 67)
+position = Vector2(775, 666)
 texture = ExtResource("1_o5qli")
 
-[node name="Button" type="Button" parent="Icon" unique_id=1422142592]
-offset_top = 51.0
-offset_right = 276.0
-offset_bottom = 295.0
+[node name="Button" type="Button" parent="." unique_id=1422142592]
+offset_left = 345.0
+offset_top = 107.7
+offset_right = 621.0
+offset_bottom = 351.7
 text = "are you feeiing good"
 
-[connection signal="pressed" from="Icon/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

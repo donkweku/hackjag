@@ -12,4 +12,4 @@ func _process(delta: float) -> void:
 
 
 func _on_button_pressed() -> void:
-	print("hello")
+	$Icon.position.x = $Icon.position.x + 10
